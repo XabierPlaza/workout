@@ -3,8 +3,8 @@
  * Estrategia: responde desde la caché al instante y actualiza en segundo plano.
  * VERSION y APP los rellena scripts/publicar.mjs en cada publicación (versión con fecha y lista real de archivos).
  * Las llamadas a Google no se tocan. */
-const VERSION = "workout-20261118-1449";
-const APP = ["./","assets/index-BdarSYda.css","assets/index-CMA_sgIt.js","favicon.ico","iconos/apple-touch-icon.png","iconos/favicon-16.png","iconos/favicon-32.png","iconos/favicon-48.png","iconos/favicon.svg","iconos/icon-192.png","iconos/icon-512.png","iconos/icon-maskable-512.png","index.html","manifest.webmanifest","vendor/exceljs.min.js","vendor/xlsx.full.min.js"];
+const VERSION = "workout-20261215-1102";
+const APP = ["./","assets/index-2eTJOxBF.css","assets/index-CQ9rdcFs.js","assets/montserrat-latin-wght-normal-l_AIctKy.woff2","favicon.ico","iconos/apple-touch-icon.png","iconos/favicon-16.png","iconos/favicon-32.png","iconos/favicon-48.png","iconos/favicon.svg","iconos/icon-192.png","iconos/icon-512.png","iconos/icon-maskable-512.png","index.html","manifest.webmanifest","vendor/exceljs.min.js","vendor/xlsx.full.min.js"];
 
 self.addEventListener("install", e => {
   // cache: "reload": baja los archivos del servidor, no de la caché HTTP del navegador (podría tener un index.html antiguo)

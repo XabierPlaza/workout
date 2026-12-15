@@ -5,8 +5,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Workout</title>
-<meta name="theme-color" content="#f2f2f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#24292d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Workout">
@@ -18,66 +18,69 @@
 <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="iconos/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="iconos/favicon-16.png" type="image/png" sizes="16x16">
-  <script type="module" crossorigin src="./assets/index-CMA_sgIt.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BdarSYda.css">
+  <script type="module" crossorigin src="./assets/index-CQ9rdcFs.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-2eTJOxBF.css">
 </head>
 <body>
-<!-- navegación abajo, al alcance del pulgar (como Hevy y Strong): las dos pantallas y «Más» (el menú) -->
+<!-- navegación abajo, al alcance del pulgar (como Gymshark Training): las cuatro pantallas -->
 <nav class="barra" aria-label="Navegación">
   <div class="barra-in" id="vistaSeg">
-    <button type="button" class="barra-btn" data-vista="entrenar" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 12h7M3 12h1.5M19.5 12H21M6 8.5v7M8.5 7v10M15.5 7v10M18 8.5v7"/></svg><span>Entrenar</span></button>
-    <button type="button" class="barra-btn" data-vista="historial" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M7 16V11M12 16V6M17 16v-7"/></svg><span>Historial</span></button>
-    <div class="nav-right">
-      <button class="barra-btn menu-btn" id="btnMenu" type="button" aria-expanded="false" aria-controls="topMenu" aria-label="Más: ejercicios, datos y ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span>Más</span><span class="dot" id="syncDot"></span></button>
-      <!-- menú desplegable (botón con aria-expanded): no es role="menu" porque lleva también el selector de tema -->
-      <div class="top-menu" id="topMenu" hidden>
-        <p class="tm-h">Entrenamiento</p>
-        <button type="button" id="btnEjercicios"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 12h7M3 12h1.5M19.5 12H21M6 8.5v7M8.5 7v10M15.5 7v10M18 8.5v7"/></svg>Ejercicios</button>
-        <div class="tm-sep" role="separator"></div>
-        <p class="tm-h">Datos</p>
-        <button type="button" id="btnDatos"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg><span class="tm-2l"><span id="btnDatosLbl">Datos y Google Drive</span><span class="tm-status" id="tmStatus"></span></span></button>  <!-- segunda línea: estado de los datos -->
-        <div class="tm-sep" role="separator"></div>
-        <p class="tm-h">Ajustes</p>
-        <div class="tm-theme"><span class="tm-theme-l"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/></svg>Tema</span>
-          <span class="switch" role="group" aria-label="Tema" id="themeSeg"><button type="button" data-tema="auto" title="Según el móvil o el navegador">Auto</button><button type="button" data-tema="light">Claro</button><button type="button" data-tema="dark">Oscuro</button></span></div>
-        <!-- fotos de los ejercicios (miniaturas en el entreno, el editor y el catálogo): se recuerda en cada dispositivo -->
-        <div class="tm-theme"><span class="tm-theme-l"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="10" r="1.8"/><path d="m4 17 5-4.5 3.5 3 3-2.5 4.5 4"/></svg>Fotos</span>
-          <span class="switch" role="group" aria-label="Fotos de los ejercicios" id="fotosSeg"><button type="button" data-fotos="si">Sí</button><button type="button" data-fotos="no">No</button></span></div>
-      </div>
-    </div>
+    <button type="button" class="barra-btn" data-vista="entrenar" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="r" x="3.5" y="3.5" width="17" height="17"/><path class="t" d="M12 7.5v9M7.5 12h9"/></svg><span>Rutinas</span></button>
+    <button type="button" class="barra-btn" data-vista="ejercicios" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="r" d="M5 8h2.5v8H5zM16.5 8H19v8h-2.5z"/><path d="M7.5 12h9M2.5 10v4M21.5 10v4"/></svg><span>Ejercicios</span></button>
+    <button type="button" class="barra-btn" data-vista="historial" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="r" d="M3.5 15.5h4v5h-4zM10 10.5h4v10h-4zM16.5 4.5h4v16h-4z"/></svg><span>Progreso</span></button>
+    <button type="button" class="barra-btn" data-vista="ajustes" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="r" d="M10.3 3h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9L1.400 14.800v-3.400l2.600-.5.8-1.900-1.500-2.200 2.400-2.400 2.200 1.500 1.900-.8z" transform="translate(1.200 .6) scale(.9)"/><circle class="c" cx="12" cy="12" r="3"/></svg><span>Ajustes</span><span class="dot" id="syncDot"></span></button>
   </div>
 </nav>
 
+<!-- lo único que se desplaza (styles/secciones.css); las franjas y la barra de abajo quedan fuera -->
+<div class="pagina" id="pagina">
 <main class="shell">
   <h1 class="vh">Workout</h1>
   <p class="vh" id="asaAyuda">Mantén pulsado y arrastra para cambiar el orden, o usa las flechas arriba y abajo.</p>
   <div id="errorBox"></div>
 
-  <section class="card" id="vista-entrenar" aria-labelledby="tit-rutinas">
+  <section class="pantalla" id="vista-entrenar" aria-labelledby="tit-rutinas">
     <!-- como en toda la app: los controles de la sección, arriba a la derecha en la fila del nombre -->
     <div class="ctl-head"><h2 class="eyebrow" id="tit-rutinas">Rutinas</h2><div class="filters" id="rutinasCtl"></div></div>
     <div id="rutinas"></div>
   </section>
 
   <!-- editor de una rutina (secciones/editor.ts): nombre, y cada ejercicio con su tabla de series -->
-  <section class="card" id="vista-rutina" aria-labelledby="tit-editor" hidden>
+  <section class="pantalla" id="vista-rutina" aria-labelledby="tit-editor" hidden>
     <div class="ctl-head"><h2 class="eyebrow" id="tit-editor">Editar rutina</h2><div class="filters" id="editorCtl"></div></div>
     <div id="editor"></div>
   </section>
 
   <!-- entreno en curso (secciones/entreno.ts): la rutina y «Terminar» en la fila del nombre; todos los ejercicios, uno debajo de otro -->
-  <section class="card" id="vista-entreno" aria-labelledby="tit-entreno" hidden>
-    <div class="ctl-head"><h2 class="eyebrow" id="tit-entreno"></h2><div class="filters" id="entrenoCtl"></div></div>
+  <section class="pantalla" id="vista-entreno" aria-labelledby="tit-entreno" hidden>
+    <div class="ctl-head"><div class="tit-2"><h2 class="eyebrow" id="tit-entreno"></h2><span class="num" id="entrenoDur"></span></div><div class="filters" id="entrenoCtl"></div></div>
     <div id="entreno"></div>
   </section>
 
-  <section class="card" id="vista-historial" aria-labelledby="tit-historial" hidden>
-    <div class="ctl-head"><h2 class="eyebrow" id="tit-historial">Historial</h2><div class="filters" id="historialCtl">
-      <span class="switch" role="group" aria-label="Vista del historial" id="histSeg"><button type="button" data-hist="sesiones" aria-pressed="true">Entrenamientos</button><button type="button" data-hist="progreso" aria-pressed="false">Progreso</button></span>
-      <select class="sel" id="progEj" aria-label="Ejercicio"></select></div></div>
+  <!-- ejercicios: por músculo y, debajo, la lista; tocar uno abre su ficha (dialogos/ejercicios.ts) -->
+  <section class="pantalla" id="vista-ejercicios" aria-labelledby="tit-ejercicios" hidden>
+    <div class="ctl-head"><h2 class="eyebrow" id="tit-ejercicios">Ejercicios</h2><div class="filters"><button type="button" class="btn btn--icon" data-nueva="ejercicio" aria-label="Nuevo ejercicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button></div></div>
+    <div id="gruposEj"></div>
+    <div id="ejercicios"></div>
+  </section>
+
+  <section class="pantalla" id="vista-historial" aria-labelledby="tit-historial" hidden>
+    <div class="ctl-head"><h2 class="eyebrow" id="tit-historial">Progreso</h2></div>
+    <div class="tabs" role="group" aria-label="Vista del progreso" id="histSeg"><button type="button" data-hist="sesiones" aria-pressed="true">Entrenos</button><button type="button" data-hist="progreso" aria-pressed="false">Récords</button></div>
     <div id="historial"></div>
   </section>
+
+  <!-- ajustes (ui/menu.ts): se recuerdan en cada dispositivo; los datos se abren en su ventana (dialogos/datos.ts) -->
+  <section class="pantalla" id="vista-ajustes" aria-labelledby="tit-ajustes" hidden>
+    <div class="ctl-head"><h2 class="eyebrow" id="tit-ajustes">Ajustes</h2></div>
+    <h3 class="aj-t">Aspecto</h3>
+    <div class="aj"><span>Tema</span><span class="switch" role="group" aria-label="Tema" id="themeSeg"><button type="button" data-tema="auto" title="Según el móvil o el navegador">Auto</button><button type="button" data-tema="light">Claro</button><button type="button" data-tema="dark">Oscuro</button></span></div>
+    <div class="aj"><span id="fotosLbl">Fotos de los ejercicios</span><button type="button" class="inter" role="switch" aria-checked="true" aria-labelledby="fotosLbl" id="fotosSw"></button></div>
+    <h3 class="aj-t">Datos</h3>
+    <button type="button" class="aj flecha" id="btnDatos"><span><span id="btnDatosLbl">Excel y Google Drive</span><small id="tmStatus"></small></span></button>
+  </section>
 </main>
+</div>
 
 <div id="toast" role="status" aria-live="polite" popover="manual"></div>
 <!-- entreno en curso minimizado (secciones/entreno.ts): franja encima de la barra de abajo para volver a él -->
@@ -87,49 +90,44 @@
 <aside class="descanso" id="descanso" aria-label="Descanso" hidden>
   <div class="desc-barra" aria-hidden="true"><span id="descansoProg"></span></div>
   <div class="desc-in">
-    <button type="button" class="desc-ver" id="descansoVer"><span class="desc-l">Descanso</span><span class="num desc-t" id="descansoT"></span><span class="vh">, ver en grande</span></button>
+    <button type="button" class="btn btn--icon" id="descansoMin" aria-label="Minimizar el descanso"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+    <button type="button" class="desc-ver" id="descansoVer"><svg class="desc-aro" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="95"/><circle cx="100" cy="100" r="95" pathLength="100" id="descansoAro"/></svg><span class="desc-l">Descanso</span><span class="num desc-t" id="descansoT"></span><span class="vh">, ver en grande</span></button>
+    <p class="desc-sig" id="descansoSig"></p>
     <div class="desc-aj"><button type="button" class="btn btn--secondary" id="descansoMenos">−15 s</button><button type="button" class="btn btn--secondary" id="descansoMas">+15 s</button></div>
-    <div class="desc-acc"><button type="button" class="btn btn--secondary" id="descansoMin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span class="btn-lbl">Minimizar</span></button><button type="button" class="btn btn--secondary" id="descansoSaltar">Saltar</button></div>
+    <div class="desc-acc"><button type="button" class="btn btn--secondary" id="descansoSaltar">Saltar</button></div>
   </div>
 </aside>
 
 <dialog id="dlg-confirm" class="dlg-confirm" tabindex="-1"><form method="dialog" class="plain">
   <h3 id="cfmTitle">¿Seguro?</h3>
   <p id="cfmMsg" class="cfm-msg"></p>
-  <div class="actions"><span class="sp"></span>
-    <button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cancelar</button>
-    <button class="btn btn--danger-solid btn--lg" value="ok" id="cfmOk">Eliminar</button></div>
+  <div class="actions"><button class="btn btn--danger-solid btn--lg" value="ok" id="cfmOk">Eliminar</button><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cancelar</button></div>
 </form></dialog>
-<dialog id="dlg-empezar" class="dlg-confirm" tabindex="-1"><form method="dialog" class="plain">
-  <h3 id="empTitle">Rutina</h3>
+<!-- una rutina, antes de empezarla (dialogos/empezar.ts): la foto de su primer ejercicio que tenga, qué lleva y «Empezar» -->
+<dialog id="dlg-empezar" tabindex="-1"><form method="dialog" class="plain">
+  <h3>Rutina</h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+  <img id="empFoto" class="emp-foto" alt="" hidden>
+  <div class="emp-cab"><p class="emp-n ficha-n" id="empTitle"></p><p class="emp-d" id="empDatos"></p></div>
+  <p class="aj-t ficha-n">Ejercicios</p>
   <ul class="lista ordenando emp-lista" id="empLista" data-lista="inicio"></ul>
-  <div class="actions"><span class="sp"></span>
-    <button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cancelar</button>
-    <button class="btn btn--primary btn--lg" value="ok" id="empOk">Empezar</button></div>
+  <div class="actions"><button class="btn btn--primary btn--lg" value="ok" id="empOk">Empezar</button></div>
 </form></dialog>
 <dialog id="dlg-elegir" tabindex="-1"><form method="dialog" class="plain">
-  <h3 id="elegirTitle">Añadir ejercicio</h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h3 id="elegirTitle">Añadir ejercicio</h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <div id="elegirLista"></div>
-  <div class="actions"><button type="button" class="btn btn--secondary btn--lg" id="elegirNuevo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="btn-lbl">Nuevo ejercicio</span></button><span class="sp"></span>
-    <button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cancelar</button></div>
+  <div class="actions"><button type="button" class="btn btn--secondary btn--lg" id="elegirNuevo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="btn-lbl">Nuevo ejercicio</span></button></div>
 </form></dialog>
 <dialog id="dlg-datos" tabindex="-1"><form method="dialog" class="plain">
-  <h3 id="datosTitle">Datos</h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h3 id="datosTitle">Datos</h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <div id="datosBody" class="datos-body"></div>
   <div class="err" id="datosErr"></div>
-  <div class="actions"><span class="sp"></span><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cerrar</button></div>
+  <div class="sin-pie"></div>
 </form></dialog>
 
-<!-- catálogo de ejercicios (menú ⋯ › Ejercicios): cada fila abre su formulario -->
-<dialog id="dlg-ejercicios" tabindex="-1"><form method="dialog" class="plain">
-  <h3>Ejercicios</h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-  <div id="listaEjercicios"></div>
-  <div class="actions"><span class="sp"></span><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cerrar</button><button class="btn btn--primary btn--lg" type="button" data-nueva="ejercicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Nuevo ejercicio</button></div>
-</form></dialog>
 
 <!-- formularios (dialogos/formulario.ts): name = columna del Excel; «*» en los obligatorios; los avisos los pone ui/validacion.ts -->
 <dialog id="dlg-ejercicio" tabindex="-1"><form novalidate method="dialog" data-tabla="ejercicios">
-  <h3 data-t-new="Nuevo ejercicio" data-t-edit="Editar ejercicio"></h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h3 data-t-new="Nuevo ejercicio" data-t-edit="Editar ejercicio"></h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <label class="fld"><span class="fl">Nombre</span><input name="Nombre" required autocomplete="off"></label>
   <label class="fld"><span class="fl">Grupo muscular</span><select name="Grupo" id="ejGrupo"><option value="" data-placeholder>Seleccionar…</option></select></label>
   <!-- foto (datos/fotos.ts): de la galería o de la cámara; el campo guarda solo su nombre -->
@@ -139,20 +137,20 @@
     <input type="hidden" name="Imagen" id="ejFoto"><input type="file" accept="image/*" id="ejFotoArchivo" hidden></div>
   <label class="fld">Notas<textarea name="Notas" rows="2" placeholder="Opcional"></textarea></label>
   <div class="err"></div>
-  <div class="actions"><button class="btn btn--danger btn--lg" type="button" data-del>Eliminar</button><span class="sp"></span><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cancelar</button><button class="btn btn--primary btn--lg" value="ok">Guardar</button></div>
+  <div class="actions"><button class="btn btn--primary btn--lg" value="ok">Guardar</button><button class="btn btn--danger btn--lg" type="button" data-del>Eliminar</button></div>
 </form></dialog>
 
 <!-- rutina nueva: solo el nombre; al guardarla se abre su editor para añadirle ejercicios -->
 <dialog id="dlg-rutina" tabindex="-1"><form novalidate method="dialog" data-tabla="rutinas">
-  <h3 data-t-new="Nueva rutina" data-t-edit="Nueva rutina"></h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h3 data-t-new="Nueva rutina" data-t-edit="Nueva rutina"></h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <label class="fld"><span class="fl">Nombre</span><input name="Nombre" required autocomplete="off"></label>
   <div class="err"></div>
-  <div class="actions"><span class="sp"></span><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cancelar</button><button class="btn btn--primary btn--lg" value="ok">Crear</button></div>
+  <div class="actions"><button class="btn btn--primary btn--lg" value="ok">Crear</button></div>
 </form></dialog>
 
 <!-- ejercicio de una rutina: cuál, repeticiones objetivo y descanso (sus series, en la tabla del editor) -->
 <dialog id="dlg-paso" tabindex="-1"><form novalidate method="dialog" data-tabla="rutinaEjercicios">
-  <h3 data-t-new="Añadir ejercicio" data-t-edit="Editar ejercicio de la rutina"></h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h3 data-t-new="Añadir ejercicio" data-t-edit="Editar ejercicio de la rutina"></h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <label class="fld"><span class="fl">Ejercicio</span><select name="ID_Ejercicio" id="pasoEj" data-req="1"></select></label>
   <!-- cifras cortas: siempre en dos columnas, también en el móvil -->
   <div class="f2 corto">
@@ -162,20 +160,20 @@
   </div>
   <label class="fld">Notas<textarea name="Notas" rows="2" placeholder="Opcional"></textarea></label>
   <div class="err"></div>
-  <div class="actions"><button class="btn btn--danger btn--lg" type="button" data-del>Eliminar</button><span class="sp"></span><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cancelar</button><button class="btn btn--primary btn--lg" value="ok">Guardar</button></div>
+  <div class="actions"><button class="btn btn--primary btn--lg" value="ok">Guardar</button><button class="btn btn--danger btn--lg" type="button" data-del>Eliminar</button></div>
 </form></dialog>
 <!-- foto de un ejercicio en grande (al tocar su miniatura) -->
 <dialog id="dlg-foto" tabindex="-1"><form method="dialog" class="plain">
-  <h3 id="fotoTit"></h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h3 id="fotoTit"></h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <img id="fotoGrande" class="foto-grande" alt="">
-  <div class="actions"><span class="sp"></span><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cerrar</button></div>
+  <div class="sin-pie"></div>
 </form></dialog>
 <!-- entrenamiento del historial (dialogos/sesion.ts) -->
 <dialog id="dlg-sesion" tabindex="-1"><form method="dialog" class="plain">
-  <h3 id="sesionTit"></h3><button class="dlg-x" value="cancel" formnovalidate aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <h3 id="sesionTit"></h3><button type="button" class="dlg-x" aria-label="Volver"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
   <div id="sesionBody" class="sesion-body"></div>
   <div class="err" id="sesionErr"></div>
-  <div class="actions"><button class="btn btn--danger btn--lg" type="button" id="sesionDel">Eliminar</button><span class="sp"></span><button class="btn btn--secondary btn--lg" value="cancel" formnovalidate>Cerrar</button></div>
+  <div class="actions"><button class="btn btn--danger btn--lg" type="button" id="sesionDel">Eliminar</button></div>
 </form></dialog>
 <input type="file" id="fileImport" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden>
 
