@@ -3,10 +3,11 @@
 <head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com https://apis.google.com https://www.gstatic.com https://ssl.gstatic.com; style-src 'self' 'unsafe-inline' https://accounts.google.com; img-src 'self' data: blob: https://*.googleusercontent.com https://www.gstatic.com https://ssl.gstatic.com; connect-src 'self' https://www.googleapis.com https://content.googleapis.com https://accounts.google.com; frame-src https://accounts.google.com https://docs.google.com https://drive.google.com https://content.googleapis.com; media-src 'self' blob:; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Workout</title>
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)">
+<script src="tema.js"></script>  <!-- antes de pintar: el tema elegido -->
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Workout">
@@ -18,8 +19,8 @@
 <link rel="icon" href="iconos/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="iconos/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="iconos/favicon-16.png" type="image/png" sizes="16x16">
-  <script type="module" crossorigin src="./assets/index-CQ9rdcFs.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-2eTJOxBF.css">
+  <script type="module" crossorigin src="./assets/index-SFAB3Kw_.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BKSs-aTg.css">
 </head>
 <body>
 <!-- navegación abajo, al alcance del pulgar (como Gymshark Training): las cuatro pantallas -->
@@ -78,6 +79,8 @@
     <div class="aj"><span id="fotosLbl">Fotos de los ejercicios</span><button type="button" class="inter" role="switch" aria-checked="true" aria-labelledby="fotosLbl" id="fotosSw"></button></div>
     <h3 class="aj-t">Datos</h3>
     <button type="button" class="aj flecha" id="btnDatos"><span><span id="btnDatosLbl">Excel y Google Drive</span><small id="tmStatus"></small></span></button>
+    <h3 class="aj-t">Aplicación</h3>
+    <button type="button" class="aj" id="btnVersion"><span>Buscar actualización<small id="version"></small></span></button>
   </section>
 </main>
 </div>
